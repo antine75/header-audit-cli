@@ -41,6 +41,8 @@ SCORE STATUS URL
 
 Each header contributes one point. The current checks are HSTS with a `max-age` directive, CSP with `default-src` or `script-src`, `X-Content-Type-Options: nosniff`, `X-Frame-Options` set to `DENY` or `SAMEORIGIN`, a non-empty `Referrer-Policy`, and a non-empty `Permissions-Policy`.
 
+Redirects are followed by the HTTP client, so the score reflects the final response headers rather than the first hop.
+
 ## Exit codes
 
 | Code | Meaning |
